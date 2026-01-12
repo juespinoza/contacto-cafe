@@ -2,7 +2,7 @@
   "site": {
     "name": "Contacto Café Social Club",
     "tagline": "Café especial + cultura no Centro Histórico ☕️📚🎶",
-    "description": "Microtorrefação de café especial no Centro Histórico de Assunção. Espresso, filtrados e bebidas autorais, com acompanhamentos artesanais e um clima cultural—vinil, livros e eventos.",
+    "description": "Microtorrefação de café especial no Centro Histórico de Assunção. Espresso, filtrados e bebidas autorais, com acompanhamentos artesanais e um clima cultural-vinil, livros e eventos.",
     "address": "Caballero (entre 25 de Mayo e Mariscal Estigarribia), Assunção, Paraguai",
     "hours": {
       "weekdays": "Seg - Sex: 7:30 - 19:00",
@@ -27,7 +27,7 @@
     "hero": {
       "title": "Contacto Café Social Club",
       "subtitle": "Microtorrefação. Espresso. Cultura.",
-      "text": "Um clube social do café no coração de Assunção: grãos torrados com precisão, bebidas autorais e um espaço para encontros—entre livros, vinil e boas conversas.",
+      "text": "Um clube social do café no coração de Assunção: grãos torrados com precisão, bebidas autorais e um espaço para encontros-entre livros, vinil e boas conversas.",
       "cta": { "label": "Ver o Menu", "href": "menu" },
       "image": "contacto_hero_neialg"
     },
@@ -60,13 +60,13 @@
     ],
     "visit": {
       "title": "Visite-nos",
-      "text": "Centro Histórico de Assunção — café especial, cultura e comunidade.",
+      "text": "Centro Histórico de Assunção, café especial, cultura e comunidade.",
       "button": "Como chegar"
     }
   },
   "menuPage": {
     "title": "Nosso Menu",
-    "subtitle": "Clássicos e autorais—sempre com bom café",
+    "subtitle": "Clássicos e autorais-sempre com bom café",
     "sections": [
       {
         "title": "Espresso & Clássicos",
@@ -142,7 +142,7 @@
         "name": "Sanduíche autoral",
         "price": 35000,
         "short": "Opções salgadas para comer bem.",
-        "long": "Combinações criativas com opções vegetarianas—pensadas para harmonizar com a sua xícara.",
+        "long": "Combinações criativas com opções vegetarianas-pensadas para harmonizar com a sua xícara.",
         "images": [
           "contacto_food_01_wsylno",
           "contacto_food_02_wjz8fg",
@@ -158,7 +158,7 @@
       "image": "contacto_interior_01_n0klm5",
       "paragraphs": [
         "O Contacto Café Social Club nasceu de uma ideia simples: café especial deve ser acessível, acolhedor e parte da vida cotidiana.",
-        "Mais do que um café, somos um ponto cultural no Centro Histórico—café, livros, vinil e eventos para reconectar com a cidade."
+        "Mais do que um café, somos um ponto cultural no Centro Histórico-café, livros, vinil e eventos para reconectar com a cidade."
       ]
     },
     "teamTitle": "Nosso Time",
@@ -167,7 +167,7 @@
       {
         "name": "Time Contacto",
         "role": "Baristas & Torra",
-        "bio": "Cuidamos do grão, da extração e dos detalhes—para que cada xícara conte uma história."
+        "bio": "Cuidamos do grão, da extração e dos detalhes-para que cada xícara conte uma história."
       }
     ],
     "bannerImage": "contacto_banner_idbbb1"

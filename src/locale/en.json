@@ -2,7 +2,7 @@
   "site": {
     "name": "Contacto Café Social Club",
     "tagline": "Specialty coffee + culture in Asunción’s historic center ☕️📚🎶",
-    "description": "A specialty micro-roaster in Asunción’s historic center. Espresso, filter brews and signature drinks, with artisan pastries and a cultural vibe—vinyl, books and events.",
+    "description": "A specialty micro-roaster in Asunción’s historic center. Espresso, filter brews and signature drinks, with artisan pastries and a cultural vibe-vinyl, books and events.",
     "address": "Caballero (between 25 de Mayo and Mariscal Estigarribia), Asunción, Paraguay",
     "hours": {
       "weekdays": "Mon - Fri: 7:30 AM - 7:00 PM",
@@ -27,7 +27,7 @@
     "hero": {
       "title": "Contacto Café Social Club",
       "subtitle": "Micro-roasting. Espresso. Culture.",
-      "text": "A coffee social club in the heart of Asunción: carefully roasted beans, signature drinks, and a space to meet—between books, vinyl and great conversations.",
+      "text": "A coffee social club in the heart of Asunción: carefully roasted beans, signature drinks, and a space to meet-between books, vinyl and great conversations.",
       "cta": { "label": "View Menu", "href": "menu" },
       "image": "contacto_hero_neialg"
     },
@@ -60,13 +60,13 @@
     ],
     "visit": {
       "title": "Visit us",
-      "text": "Asunción Historic Center — specialty coffee, culture and community.",
+      "text": "Asunción Historic Center, specialty coffee, culture and community.",
       "button": "Get directions"
     }
   },
   "menuPage": {
     "title": "Our Menu",
-    "subtitle": "Classics & signature—always great coffee",
+    "subtitle": "Classics & signature-always great coffee",
     "sections": [
       {
         "title": "Espresso & Classics",
@@ -118,7 +118,7 @@
           },
           {
             "name": "Iced Latte",
-            "desc": "Chilled latte—perfect for warm days.",
+            "desc": "Chilled latte-perfect for warm days.",
             "price": 26000
           }
         ]
@@ -134,7 +134,7 @@
         "name": "Artisan croissants",
         "price": 12000,
         "short": "Flaky, buttery, addictive.",
-        "long": "Perfect with espresso or filter coffee—great for a quick break or to share.",
+        "long": "Perfect with espresso or filter coffee-great for a quick break or to share.",
         "images": [
           "contacto_coffee_02_kx0ugh",
           "contacto_coffee_01_tsgpp0",
@@ -146,7 +146,7 @@
         "name": "Signature sandwich",
         "price": 35000,
         "short": "Savory options to eat well.",
-        "long": "Creative combinations with vegetarian options—designed to match your cup.",
+        "long": "Creative combinations with vegetarian options-designed to match your cup.",
         "images": [
           "contacto_food_01_wsylno",
           "contacto_food_02_wjz8fg",
@@ -162,7 +162,7 @@
       "image": "contacto_interior_01_n0klm5",
       "paragraphs": [
         "Contacto Café Social Club was born from a simple idea: specialty coffee should be accessible, welcoming, and part of everyday life.",
-        "More than a café, we’re a cultural meeting point in Asunción’s historic center—coffee, books, vinyl and events to reconnect with the city."
+        "More than a café, we’re a cultural meeting point in Asunción’s historic center-coffee, books, vinyl and events to reconnect with the city."
       ]
     },
     "teamTitle": "Our Team",
@@ -171,7 +171,7 @@
       {
         "name": "Contacto Team",
         "role": "Baristas & Roasting",
-        "bio": "We care about the bean, the extraction and the details—so every cup tells a story."
+        "bio": "We care about the bean, the extraction and the details-so every cup tells a story."
       }
     ],
     "bannerImage": "contacto_banner_idbbb1"
