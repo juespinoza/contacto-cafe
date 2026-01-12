@@ -1,0 +1,233 @@
+{
+  "site": {
+    "name": "Contacto Café Social Club",
+    "tagline": "Café de especialidad + cultura en el Casco Histórico ☕️📚🎶",
+    "description": "Microtostador de café de especialidad en el Casco Histórico de Asunción. Espresso, filtrados y bebidas de autor, acompañados de medialunas artesanales y un ambiente cultural con vinilos, libros y eventos.",
+    "address": "Caballero (entre 25 de Mayo y Mariscal Estigarribia), Asunción, Paraguay",
+    "hours": {
+      "weekdays": "Lunes - Viernes: 7:30 AM - 7:00 PM",
+      "weekends": "Sábado - Domingo: 4:00 PM - 8:00 PM"
+    },
+    "social": {
+      "instagram": "https://www.instagram.com/contactocafesocialclub/",
+      "facebook": "",
+      "whatsapp": "https://wa.me/595994265587"
+    },
+    "googleMapsUrl": "https://maps.app.goo.gl/GMzoqCX1b4KD5xXJ6",
+    "cloudinaryFolder": "v1768181742"
+  },
+  "nav": {
+    "home": "Inicio",
+    "menu": "Menú",
+    "products": "Productos",
+    "about": "Nosotros",
+    "contact": "Contacto"
+  },
+  "home": {
+    "hero": {
+      "title": "Contacto Café Social Club",
+      "subtitle": "Microtostador. Espresso. Cultura.",
+      "text": "Un club social del café en el corazón de Asunción: granos tostados con precisión, bebidas de autor y un espacio para encontrarnos entre libros, vinilos y buena conversación.",
+      "cta": { "label": "Ver el Menú", "href": "menu" },
+      "image": "contacto_hero_01"
+    },
+    "features": {
+      "title": "Por qué elegir Contacto",
+      "list": [
+        {
+          "icon": "coffee",
+          "title": "Microtostador de especialidad",
+          "text": "Tostado semanal y café tratado con respeto y precisión para una experiencia consistente."
+        },
+        {
+          "icon": "sparkles",
+          "title": "Bebidas de autor",
+          "text": "Combinaciones creativas y perfiles distintos, además de espresso y filtrados clásicos."
+        },
+        {
+          "icon": "heart",
+          "title": "Café + cultura",
+          "text": "Un espacio de encuentro: libros, vinilos, diseño y eventos en el Casco Histórico."
+        }
+      ]
+    },
+    "gallery": [
+      "contacto_gallery_01",
+      "contacto_gallery_02",
+      "contacto_gallery_03",
+      "contacto_gallery_04",
+      "contacto_gallery_05"
+    ],
+    "visit": {
+      "title": "Vení a encontrarnos",
+      "text": "Casco Histórico de Asunción — café de especialidad, cultura y comunidad.",
+      "button": "Cómo llegar"
+    }
+  },
+  "menuPage": {
+    "title": "Nuestro Menú",
+    "subtitle": "Clásicos y autor, siempre con buen café",
+    "sections": [
+      {
+        "title": "Espresso & Clásicos",
+        "items": [
+          {
+            "name": "Espresso",
+            "desc": "Corto e intenso, con extracción precisa.",
+            "price": 15000
+          },
+          {
+            "name": "Americano",
+            "desc": "Espresso alargado, balanceado y limpio.",
+            "price": 17000
+          },
+          {
+            "name": "Cappuccino",
+            "desc": "Espresso con leche texturizada y espuma.",
+            "price": 20000
+          },
+          {
+            "name": "Latte",
+            "desc": "Suave y cremoso, ideal para el día a día.",
+            "price": 22000
+          }
+        ]
+      },
+      {
+        "title": "Filtrados",
+        "items": [
+          {
+            "name": "V60 / Pour Over",
+            "desc": "Taza limpia, notas y aromas resaltados.",
+            "price": 25000
+          },
+          {
+            "name": "Aeropress",
+            "desc": "Dulzor y cuerpo, método versátil.",
+            "price": 25000
+          }
+        ]
+      },
+      {
+        "title": "Fríos",
+        "items": [
+          {
+            "name": "Cold Brew",
+            "desc": "Baja acidez, suave y refrescante.",
+            "price": 28000
+          },
+          {
+            "name": "Iced Latte",
+            "desc": "Latte frío, perfecto para el calor.",
+            "price": 26000
+          }
+        ]
+      }
+    ]
+  },
+  "productsPage": {
+    "title": "Nuestros Productos",
+    "subtitle": "Para acompañar tu café",
+    "products": [
+      {
+        "id": "medialunas-artesanales",
+        "name": "Medialunas artesanales",
+        "price": 12000,
+        "short": "Hojaldradas, mantecosas, adictivas.",
+        "long": "Medialunas artesanales ideales para acompañar espresso o filtrado. Perfectas para una pausa rápida o para compartir.",
+        "images": [
+          "contacto_product_01",
+          "contacto_product_02",
+          "contacto_gallery_02"
+        ]
+      },
+      {
+        "id": "sandwich-autor",
+        "name": "Sándwich de autor",
+        "price": 35000,
+        "short": "Opciones saladas para comer bien.",
+        "long": "Sándwiches con combinaciones creativas y opciones vegetarianas, pensados para acompañar una buena taza.",
+        "images": [
+          "contacto_food_01",
+          "contacto_food_02",
+          "contacto_gallery_04"
+        ]
+      }
+    ]
+  },
+  "aboutPage": {
+    "title": "Nuestra Historia",
+    "subtitle": "Tostado propio y comunidad",
+    "story": {
+      "image": "contacto_about_01",
+      "paragraphs": [
+        "Contacto Café Social Club nace con una idea simple: que el café de especialidad sea accesible, cercano y parte de la vida cotidiana.",
+        "Más que cafetería, somos un punto de encuentro cultural en el Casco Histórico: café, libros, vinilos y eventos para reconectar con la ciudad."
+      ]
+    },
+    "teamTitle": "Nuestro Equipo",
+    "teamSubtitle": "Barismo, tostado y hospitalidad",
+    "team": [
+      {
+        "name": "Equipo Contacto",
+        "role": "Baristas & Tostado",
+        "bio": "Cuidamos el grano, la extracción y el detalle para que cada taza cuente una historia."
+      }
+    ],
+    "bannerImage": "contacto_banner_01"
+  },
+  "contactPage": {
+    "title": "Contáctanos",
+    "subtitle": "Reservas, eventos y consultas",
+    "form": {
+      "name": "Nombre",
+      "email": "Correo Electrónico",
+      "message": "Mensaje",
+      "sendWhatsapp": "Enviar por WhatsApp",
+      "sendEmail": "Enviar por Email"
+    },
+    "reviews": {
+      "title": "Reseñas de clientes",
+      "sourceLabel": "Reseñas de Google",
+      "rating": 4.8,
+      "count": 123,
+      "items": [
+        {
+          "author": "Cliente verificado",
+          "rating": 5,
+          "date": "Reciente",
+          "text": "Café espectacular y un ambiente con mucha onda. Ideal para sentarse a charlar o leer."
+        },
+        {
+          "author": "Cliente verificado",
+          "rating": 5,
+          "date": "Reciente",
+          "text": "Atención excelente y café de especialidad muy bien hecho. Volvería sin dudar."
+        },
+        {
+          "author": "Cliente verificado",
+          "rating": 4,
+          "date": "Reciente",
+          "text": "Muy buen lugar en el centro, con un vibe cultural distinto. Recomendado."
+        }
+      ],
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3607.5882817774973!2d-57.63161909999999!3d-25.284431899999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x945da79cd2a7c0fd%3A0x225ce5246dae4eaa!2sContacto%20Caf%C3%A9%20Social%20Club!5e0!3m2!1ses-419!2spy!4v1768181742847!5m2!1ses-419!2spy",
+      "mapReviewsLink": "https://www.google.com/maps/place/Contacto+Caf%C3%A9+Social+Club/@-25.2844319,-57.6316191,17z/data=!4m8!3m7!1s0x945da79cd2a7c0fd:0x225ce5246dae4eaa!8m2!3d-25.2844319!4d-57.6316191!9m1!1b1!16s%2Fg%2F11sc2l_kzt?entry=ttu&g_ep=EgoyMDI2MDEwNy4wIKXMDSoASAFQAw%3D%3D"
+    }
+  },
+  "seo": {
+    "title": "Café de especialidad en el Casco Histórico | Contacto Café Social Club",
+    "description": "Contacto Café Social Club en Asunción: microtostador de café de especialidad, bebidas de autor, medialunas artesanales y un espacio cultural con libros y vinilos.",
+    "keywords": [
+      "café de especialidad",
+      "microtostador",
+      "Asunción",
+      "Casco Histórico",
+      "espresso",
+      "filtrados",
+      "cold brew",
+      "café y cultura"
+    ],
+    "ogImage": "og.png"
+  }
+}
