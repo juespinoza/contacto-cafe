@@ -14,7 +14,7 @@
       "whatsapp": "https://wa.me/595994265587"
     },
     "googleMapsUrl": "https://maps.app.goo.gl/GMzoqCX1b4KD5xXJ6",
-    "cloudinaryFolder": "v1768181742"
+    "cloudinaryFolder": "v1768184099"
   },
   "nav": {
     "home": "Inicio",
@@ -29,7 +29,7 @@
       "subtitle": "Microtostador. Espresso. Cultura.",
       "text": "Un club social del café en el corazón de Asunción: granos tostados con precisión, bebidas de autor y un espacio para encontrarnos entre libros, vinilos y buena conversación.",
       "cta": { "label": "Ver el Menú", "href": "menu" },
-      "image": "contacto_hero_01"
+      "image": "contacto_hero_neialg"
     },
     "features": {
       "title": "Por qué elegir Contacto",
@@ -52,11 +52,11 @@
       ]
     },
     "gallery": [
-      "contacto_gallery_01",
-      "contacto_gallery_02",
-      "contacto_gallery_03",
-      "contacto_gallery_04",
-      "contacto_gallery_05"
+      "contacto_food_02_wjz8fg",
+      "contacto_coffee_02_kx0ugh",
+      "contacto_cake_02_sim8uc",
+      "contacto_table_01_ze95w9",
+      "contacto_cake_01_lmztwv"
     ],
     "visit": {
       "title": "Vení a encontrarnos",
@@ -136,9 +136,9 @@
         "short": "Hojaldradas, mantecosas, adictivas.",
         "long": "Medialunas artesanales ideales para acompañar espresso o filtrado. Perfectas para una pausa rápida o para compartir.",
         "images": [
-          "contacto_product_01",
-          "contacto_product_02",
-          "contacto_gallery_02"
+          "contacto_coffee_02_kx0ugh",
+          "contacto_coffee_01_tsgpp0",
+          "contacto_cake_02_sim8uc"
         ]
       },
       {
@@ -148,9 +148,9 @@
         "short": "Opciones saladas para comer bien.",
         "long": "Sándwiches con combinaciones creativas y opciones vegetarianas, pensados para acompañar una buena taza.",
         "images": [
-          "contacto_food_01",
-          "contacto_food_02",
-          "contacto_gallery_04"
+          "contacto_food_01_wsylno",
+          "contacto_food_02_wjz8fg",
+          "contacto_table_01_ze95w9"
         ]
       }
     ]
@@ -159,7 +159,7 @@
     "title": "Nuestra Historia",
     "subtitle": "Tostado propio y comunidad",
     "story": {
-      "image": "contacto_about_01",
+      "image": "contacto_interior_01_n0klm5",
       "paragraphs": [
         "Contacto Café Social Club nace con una idea simple: que el café de especialidad sea accesible, cercano y parte de la vida cotidiana.",
         "Más que cafetería, somos un punto de encuentro cultural en el Casco Histórico: café, libros, vinilos y eventos para reconectar con la ciudad."
@@ -174,7 +174,7 @@
         "bio": "Cuidamos el grano, la extracción y el detalle para que cada taza cuente una historia."
       }
     ],
-    "bannerImage": "contacto_banner_01"
+    "bannerImage": "contacto_banner_idbbb1"
   },
   "contactPage": {
     "title": "Contáctanos",
@@ -190,7 +190,7 @@
       "title": "Reseñas de clientes",
       "sourceLabel": "Reseñas de Google",
       "rating": 4.8,
-      "count": 123,
+      "count": 136,
       "items": [
         {
           "author": "Cliente verificado",
@@ -228,6 +228,6 @@
       "cold brew",
       "café y cultura"
     ],
-    "ogImage": "og.png"
+    "ogImage": "og.jpg"
   }
 }

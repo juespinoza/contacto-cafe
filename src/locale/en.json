@@ -14,7 +14,7 @@
       "whatsapp": "https://wa.me/595994265587"
     },
     "googleMapsUrl": "https://maps.app.goo.gl/GMzoqCX1b4KD5xXJ6",
-    "cloudinaryFolder": "v1768181742"
+    "cloudinaryFolder": "v1768184099"
   },
   "nav": {
     "home": "Home",
@@ -29,7 +29,7 @@
       "subtitle": "Micro-roasting. Espresso. Culture.",
       "text": "A coffee social club in the heart of Asunción: carefully roasted beans, signature drinks, and a space to meet—between books, vinyl and great conversations.",
       "cta": { "label": "View Menu", "href": "menu" },
-      "image": "contacto_hero_01"
+      "image": "contacto_hero_neialg"
     },
     "features": {
       "title": "Why Contacto",
@@ -52,11 +52,11 @@
       ]
     },
     "gallery": [
-      "contacto_gallery_01",
-      "contacto_gallery_02",
-      "contacto_gallery_03",
-      "contacto_gallery_04",
-      "contacto_gallery_05"
+      "contacto_food_02_wjz8fg",
+      "contacto_coffee_02_kx0ugh",
+      "contacto_cake_02_sim8uc",
+      "contacto_table_01_ze95w9",
+      "contacto_cake_01_lmztwv"
     ],
     "visit": {
       "title": "Visit us",
@@ -136,9 +136,9 @@
         "short": "Flaky, buttery, addictive.",
         "long": "Perfect with espresso or filter coffee—great for a quick break or to share.",
         "images": [
-          "contacto_product_01",
-          "contacto_product_02",
-          "contacto_gallery_02"
+          "contacto_coffee_02_kx0ugh",
+          "contacto_coffee_01_tsgpp0",
+          "contacto_cake_02_sim8uc"
         ]
       },
       {
@@ -148,9 +148,9 @@
         "short": "Savory options to eat well.",
         "long": "Creative combinations with vegetarian options—designed to match your cup.",
         "images": [
-          "contacto_food_01",
-          "contacto_food_02",
-          "contacto_gallery_04"
+          "contacto_food_01_wsylno",
+          "contacto_food_02_wjz8fg",
+          "contacto_table_01_ze95w9"
         ]
       }
     ]
@@ -159,7 +159,7 @@
     "title": "Our Story",
     "subtitle": "Roasting in-house, building community",
     "story": {
-      "image": "contacto_about_01",
+      "image": "contacto_interior_01_n0klm5",
       "paragraphs": [
         "Contacto Café Social Club was born from a simple idea: specialty coffee should be accessible, welcoming, and part of everyday life.",
         "More than a café, we’re a cultural meeting point in Asunción’s historic center—coffee, books, vinyl and events to reconnect with the city."
@@ -174,7 +174,7 @@
         "bio": "We care about the bean, the extraction and the details—so every cup tells a story."
       }
     ],
-    "bannerImage": "contacto_banner_01"
+    "bannerImage": "contacto_banner_idbbb1"
   },
   "contactPage": {
     "title": "Contact",
@@ -190,7 +190,7 @@
       "title": "Customer reviews",
       "sourceLabel": "Google Reviews",
       "rating": 4.8,
-      "count": 123,
+      "count": 136,
       "items": [
         {
           "author": "Verified customer",
@@ -228,6 +228,6 @@
       "cold brew",
       "coffee culture"
     ],
-    "ogImage": "og.png"
+    "ogImage": "og.jpg"
   }
 }

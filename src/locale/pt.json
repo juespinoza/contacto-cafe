@@ -14,7 +14,7 @@
       "whatsapp": "https://wa.me/595994265587"
     },
     "googleMapsUrl": "https://maps.app.goo.gl/GMzoqCX1b4KD5xXJ6",
-    "cloudinaryFolder": "v1768181742"
+    "cloudinaryFolder": "v1768184099"
   },
   "nav": {
     "home": "Início",
@@ -29,7 +29,7 @@
       "subtitle": "Microtorrefação. Espresso. Cultura.",
       "text": "Um clube social do café no coração de Assunção: grãos torrados com precisão, bebidas autorais e um espaço para encontros—entre livros, vinil e boas conversas.",
       "cta": { "label": "Ver o Menu", "href": "menu" },
-      "image": "contacto_hero_01"
+      "image": "contacto_hero_neialg"
     },
     "features": {
       "title": "Por que Contacto",
@@ -52,11 +52,11 @@
       ]
     },
     "gallery": [
-      "contacto_gallery_01",
-      "contacto_gallery_02",
-      "contacto_gallery_03",
-      "contacto_gallery_04",
-      "contacto_gallery_05"
+      "contacto_food_02_wjz8fg",
+      "contacto_coffee_02_kx0ugh",
+      "contacto_cake_02_sim8uc",
+      "contacto_table_01_ze95w9",
+      "contacto_cake_01_lmztwv"
     ],
     "visit": {
       "title": "Visite-nos",
@@ -132,9 +132,9 @@
         "short": "Folhadas, amanteigadas, irresistíveis.",
         "long": "Ideais para acompanhar espresso ou filtrado. Perfeitas para uma pausa rápida ou para compartilhar.",
         "images": [
-          "contacto_product_01",
-          "contacto_product_02",
-          "contacto_gallery_02"
+          "contacto_coffee_02_kx0ugh",
+          "contacto_coffee_01_tsgpp0",
+          "contacto_cake_02_sim8uc"
         ]
       },
       {
@@ -144,9 +144,9 @@
         "short": "Opções salgadas para comer bem.",
         "long": "Combinações criativas com opções vegetarianas—pensadas para harmonizar com a sua xícara.",
         "images": [
-          "contacto_food_01",
-          "contacto_food_02",
-          "contacto_gallery_04"
+          "contacto_food_01_wsylno",
+          "contacto_food_02_wjz8fg",
+          "contacto_table_01_ze95w9"
         ]
       }
     ]
@@ -155,7 +155,7 @@
     "title": "Nossa História",
     "subtitle": "Torra própria e comunidade",
     "story": {
-      "image": "contacto_about_01",
+      "image": "contacto_interior_01_n0klm5",
       "paragraphs": [
         "O Contacto Café Social Club nasceu de uma ideia simples: café especial deve ser acessível, acolhedor e parte da vida cotidiana.",
         "Mais do que um café, somos um ponto cultural no Centro Histórico—café, livros, vinil e eventos para reconectar com a cidade."
@@ -170,7 +170,7 @@
         "bio": "Cuidamos do grão, da extração e dos detalhes—para que cada xícara conte uma história."
       }
     ],
-    "bannerImage": "contacto_banner_01"
+    "bannerImage": "contacto_banner_idbbb1"
   },
   "contactPage": {
     "title": "Contato",
@@ -186,7 +186,7 @@
       "title": "Avaliações",
       "sourceLabel": "Avaliações do Google",
       "rating": 4.8,
-      "count": 123,
+      "count": 136,
       "items": [
         {
           "author": "Cliente verificado",
@@ -224,6 +224,6 @@
       "cold brew",
       "cultura do café"
     ],
-    "ogImage": "og.png"
+    "ogImage": "og.jpg"
   }
 }
